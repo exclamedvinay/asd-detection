@@ -119,8 +119,8 @@ This project is for **educational and research purposes only**. It is not a clin
 
 ## 👤 Author
 
-**Vinay** — [@exclamedvinay](https://github.com/exclamedvinay)
-
+- Vinay Singh : [@exclamedvinay](https://github.com/exclamedvinay)
+- Shivam Saurav : [shivam-saurav-tech](https://github.com/shivam-saurav-tech)
 ---
 
 ## 📄 License
